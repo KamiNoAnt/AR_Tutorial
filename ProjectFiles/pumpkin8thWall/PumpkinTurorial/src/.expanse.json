@@ -1,0 +1,107 @@
+{
+  "objects": {
+    "a608ddd9-9379-464d-966f-5d8d8674c83c": {
+      "camera": {
+        "type": "perspective",
+        "xr": {
+          "desktop": "disabled",
+          "xrCameraType": "world",
+          "headset": "disabled",
+          "phone": "AR"
+        }
+      },
+      "components": {},
+      "geometry": null,
+      "id": "a608ddd9-9379-464d-966f-5d8d8674c83c",
+      "material": null,
+      "name": "Camera",
+      "position": [
+        0,
+        2,
+        3
+      ],
+      "rotation": [
+        0.0004436887233141012,
+        0.9659425615285845,
+        -0.25875089860082223,
+        0.0016563336561801576
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "order": 1.0308214152219775
+    },
+    "8d58aec4-fa55-4362-9dbc-a3989464825e": {
+      "id": "8d58aec4-fa55-4362-9dbc-a3989464825e",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        -0.7071067811865475,
+        0,
+        0,
+        0.7071067811865476
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {},
+      "name": "Image Target",
+      "imageTarget": {
+        "name": "tutPumpkin"
+      },
+      "order": 2.970692462285836
+    },
+    "26ee7b51-06bb-451d-a90c-e96571417684": {
+      "id": "26ee7b51-06bb-451d-a90c-e96571417684",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.4999999999999999,
+        -0.5,
+        -0.5,
+        0.5000000000000001
+      ],
+      "scale": [
+        0.25,
+        0.24999999999999994,
+        0.24999999999999994
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "8d58aec4-fa55-4362-9dbc-a3989464825e",
+      "components": {},
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/PumpkinTutorial.glb"
+        },
+        "animationClip": "*",
+        "loop": true
+      },
+      "name": "PumpkinTutorial.glb",
+      "order": 1.6269409293776342
+    }
+  },
+  "spaces": {
+    "88453035-dc0f-486d-868a-8ff7c2fda864": {
+      "id": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "name": "Default Space",
+      "activeCamera": "a608ddd9-9379-464d-966f-5d8d8674c83c"
+    }
+  },
+  "entrySpaceId": "88453035-dc0f-486d-868a-8ff7c2fda864"
+}

@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 0,
+    "left": 500,
+    "width": 3000,
+    "height": 4000,
+    "isRotated": false,
+    "originalWidth": 4000,
+    "originalHeight": 4000
+  },
+  "imagePath": "image-targets/tutPumpkin_luminance.png",
+  "metadata": null,
+  "name": "tutPumpkin",
+  "resources": {
+    "originalImage": "tutPumpkin_original.png",
+    "croppedImage": "tutPumpkin_cropped.png",
+    "thumbnailImage": "tutPumpkin_thumbnail.png",
+    "luminanceImage": "tutPumpkin_luminance.png"
+  },
+  "created": 1797537813741,
+  "updated": 1797537813741
+}
